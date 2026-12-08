@@ -77,6 +77,9 @@ def student_to_dict(rec):
     return rec.copy()
 
 def student_from_dict(d):
+    gpa = d["gpa"]
+    if isinstance(gpa, str):
+        gpa = float(gpa)
     try:
         return make_student(d["fio"], d["birthdate"], d["group"], d["gpa"])
     except KeyError as e:
