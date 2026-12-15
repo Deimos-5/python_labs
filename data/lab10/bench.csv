@@ -1,0 +1,9 @@
+operation,n,seconds
+list_pop(0),10000,0.008512
+deque_popleft,10000,0.000502
+list_insert(0),10000,0.049881
+ll_prepend,10000,0.003439
+list_pop(0),100000,1.371135
+deque_popleft,100000,0.00579
+list_insert(0),100000,6.97335
+ll_prepend,100000,0.025506
